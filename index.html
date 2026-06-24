@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Writing Task 2 — Band 5 vs Band 6 | LBEnglishCo</title>
+<style>
+  :root{
+    --ink:#1c2530; --muted:#5b6776; --line:#e2e7ee; --bg:#f6f8fb;
+    --b5:#c0392b; --b6:#1e7e54; --b7:#2563c9;
+    --amber-bg:#fff6e0; --amber-bd:#e8b84b; --amber-ink:#7a5600;
+    --card:#ffffff; --accent:#143b6b;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;color:var(--ink);
+    background:var(--bg);line-height:1.6;font-size:16px;}
+  header.brand{background:var(--accent);color:#fff;padding:26px 22px;}
+  header.brand .logo{font-weight:800;letter-spacing:.5px;font-size:14px;text-transform:uppercase;opacity:.85;}
+  header.brand h1{margin:6px 0 4px;font-size:24px;}
+  header.brand p{margin:0;opacity:.9;font-size:14px;}
+  .wrap{max-width:980px;margin:0 auto;padding:22px 16px 80px;}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:22px 22px;margin:20px 0;box-shadow:0 1px 3px rgba(0,0,0,.03);}
+  h2{font-size:20px;margin:0 0 6px;color:var(--accent);border-bottom:2px solid var(--line);padding-bottom:8px;}
+  h2 .num{display:inline-block;background:var(--accent);color:#fff;border-radius:6px;
+    width:28px;height:28px;line-height:28px;text-align:center;font-size:14px;margin-right:8px;}
+  h3{font-size:16px;margin:18px 0 6px;color:#243447;}
+  h4{font-size:14px;margin:14px 0 4px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px;}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;}
+  th{background:#eef2f7;color:#243447;font-weight:600;}
+  tr:nth-child(even) td{background:#fafbfd;}
+  .b5{color:var(--b5);font-weight:600;} .b6{color:var(--b6);font-weight:600;} .b7{color:var(--b7);font-weight:600;}
+  .pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;color:#fff;}
+  .pill.b5{background:var(--b5);} .pill.b6{background:var(--b6);} .pill.b7{background:var(--b7);}
+  .essay{background:#fbfcfe;border:1px solid var(--line);border-left:4px solid var(--b5);
+    border-radius:8px;padding:14px 16px;font-size:15px;}
+  .essay.six{border-left-color:var(--b6);}
+  .essay p{margin:0 0 10px;}
+  .qbox{background:#eef4ff;border:1px solid #c7d8f5;border-radius:8px;padding:14px 16px;font-style:normal;}
+  .qbox .task{font-weight:600;}
+  .amber{background:var(--amber-bg);border:1px solid var(--amber-bd);color:var(--amber-ink);
+    border-radius:8px;padding:12px 14px;margin:12px 0;font-size:14.5px;}
+  .amber b{color:#5e4200;}
+  .coach{background:#f0f7f2;border:1px solid #cfe6d8;border-radius:8px;padding:12px 14px;margin:10px 0;font-size:15px;}
+  .coach .say{font-style:italic;}
+  ul,ol{margin:6px 0 6px 4px;padding-left:22px;} li{margin:4px 0;}
+  .reveal-btn{background:var(--accent);color:#fff;border:none;border-radius:8px;
+    padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer;margin:8px 0;}
+  .reveal-btn:hover{background:#0f2d52;}
+  .hidden-answer{display:none;border-top:1px dashed var(--line);margin-top:10px;padding-top:10px;}
+  .hidden-answer.show{display:block;}
+  .timer{position:sticky;top:0;z-index:5;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:10px 14px;display:flex;align-items:center;gap:10px;
+    flex-wrap:wrap;box-shadow:0 1px 4px rgba(0,0,0,.05);margin-bottom:8px;}
+  .timer .disp{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--accent);min-width:78px;}
+  .timer button{border:1px solid var(--accent);background:#fff;color:var(--accent);
+    border-radius:6px;padding:6px 12px;cursor:pointer;font-weight:600;}
+  .timer button:hover{background:var(--accent);color:#fff;}
+  .timer .label{font-size:13px;color:var(--muted);}
+  .obj li::marker{color:var(--accent);font-weight:700;}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:720px){.grid2{grid-template-columns:1fr;} body{font-size:15px;}}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+  .meta span{background:rgba(255,255,255,.16);padding:4px 10px;border-radius:6px;font-size:12.5px;}
+  .note{font-size:13.5px;color:var(--muted);}
+  blockquote{margin:8px 0;padding:8px 14px;border-left:3px solid var(--accent);background:#f4f7fb;border-radius:0 6px 6px 0;}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:20px;}
+  .checklist label{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14.5px;cursor:pointer;}
+  .toc{font-size:14px;columns:2;} .toc a{color:var(--accent);text-decoration:none;} .toc a:hover{text-decoration:underline;}
+  @media(max-width:600px){.toc{columns:1;}}
+</style>
+</head>
+<body>
+<header class="brand">
+  <div class="logo">LBEnglishCo · Denizli</div>
+  <h1>From Band 5 to Band 6: Cracking IELTS Academic Writing Task 2</h1>
+  <p>A lesson on what actually separates a 5 from a 6 — and how to climb the gap.</p>
+  <div class="meta">
+    <span>Skill: Writing Task 2</span>
+    <span>Essay type: Opinion (Agree/Disagree)</span>
+    <span>Band target: 5.0 → 6.0</span>
+    <span>Duration: 90 min</span>
+    <span>Topics: Education · Technology</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h4>On this page</h4>
+    <div class="toc">
+      <a href="#s1">1. Lesson Title &amp; Frame</a><br>
+      <a href="#s2">2. Lesson Objectives</a><br>
+      <a href="#s3">3. Band 5 vs 6 Descriptors</a><br>
+      <a href="#s4">4. Question 1 — Band 5 Model</a><br>
+      <a href="#s5">5. Question 2 — Band 6 Model</a><br>
+      <a href="#s6">6. Side-by-Side Comparison</a><br>
+      <a href="#s7">7. Classroom Activity</a><br>
+      <a href="#s8">8. Upgrade Practice</a><br>
+      <a href="#s9">9. Guided Writing Task</a><br>
+      <a href="#s10">10. Homework</a><br>
+      <a href="#s11">11. Teacher Feedback Guide</a>
+    </div>
+  </section>
+
+  <!-- 1 -->
+  <section id="s1">
+    <h2><span class="num">1</span>Lesson Title</h2>
+    <p style="font-size:18px;font-weight:700;color:var(--accent);margin:4px 0;">
+      "Same Idea, Better Essay: Turning a Band 5 into a Band 6"</p>
+    <p class="note">A diagnosis-first lesson. We don't add fancy words yet — we fix the three things that
+    keep most Band 5 students stuck: answering the whole question, organising ideas clearly, and reducing
+    the grammar errors that block communication. Pair with <b>Cambridge IELTS 15, Test 2, Writing Task 2</b>
+    for an authentic follow-up essay after this lesson.</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <h2><span class="num">2</span>Lesson Objectives</h2>
+    <p>By the end of this lesson, students will be able to:</p>
+    <ul class="obj">
+      <li><b>I can</b> explain the main differences between a Band 5 and a Band 6 Task 2 essay in plain terms.</li>
+      <li><b>I can</b> spot weaknesses in Task Response, Coherence &amp; Cohesion, Lexical Resource and Grammar in a real essay.</li>
+      <li><b>I can</b> reorganise a weak paragraph into a clear <em>point → explain → example</em> structure.</li>
+      <li><b>I can</b> rewrite Band 5 sentences more clearly and accurately at Band 6 level.</li>
+    </ul>
+    <p class="note"><b>One-thing focus today:</b> the single biggest lever is <b>idea development</b> (one clear idea
+    per body paragraph, explained and supported). Everything else this lesson supports that.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <h2><span class="num">3</span>What Band 5 and Band 6 Really Mean</h2>
+    <p>Think of it like this: a <span class="b5">Band 5</span> essay <em>has ideas but loses control</em> —
+    the reader has to work hard. A <span class="b6">Band 6</span> essay <em>is clear and complete</em> — the
+    reader follows easily, even though there are still mistakes. Band 6 is not about big words. It is about
+    <b>answering fully, organising clearly, and being understood.</b></p>
+
+    <table>
+      <thead><tr><th>Criterion</th><th class="b5">Band 5</th><th class="b6">Band 6</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>Task Response</b></td>
+          <td>Answers the task only partly. Position is unclear or changes. Ideas are relevant but underdeveloped; may not address every part.</td>
+          <td>Addresses all parts of the task. Position is clear and stays the same throughout. Main ideas are relevant and explained, though not always in depth.</td>
+        </tr>
+        <tr>
+          <td><b>Coherence &amp; Cohesion</b></td>
+          <td>Some organisation, but paragraphing is weak or random. Linking words are repeated or used wrongly (<em>"and", "but", "so"</em> over and over).</td>
+          <td>Clear paragraphs with one main idea each. Uses a range of linkers (<em>however, for instance, as a result</em>), sometimes mechanically, but logic is easy to follow.</td>
+        </tr>
+        <tr>
+          <td><b>Lexical Resource</b></td>
+          <td>Basic, repetitive vocabulary. Word-choice errors. Repeats key words from the question.</td>
+          <td>Enough vocabulary to discuss the topic. Some less-common words and collocations, with occasional errors that don't stop meaning.</td>
+        </tr>
+        <tr>
+          <td><b>Grammatical Range &amp; Accuracy</b></td>
+          <td>Mostly simple sentences. Frequent errors (articles, tenses, word order) that sometimes make meaning unclear.</td>
+          <td>A mix of simple and complex sentences. Errors are frequent but usually do <em>not</em> block communication.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="amber"><b>Turkish L1 note (teacher):</b> The jump to Band 6 often stalls on
+    <b>articles (a/the)</b> and <b>over-use of present simple</b> — both predictable because Turkish has no
+    articles and leans on the present tense. Flag these as "expected L1 patterns," not personal weaknesses.</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <h2><span class="num">4</span>Question 1 — Band 5 Demonstration</h2>
+    <p class="note">Question type: <b>Opinion (Agree/Disagree)</b> · Topic: Education</p>
+    <div class="qbox">
+      <p class="task">Some people believe that university students should pay the full cost of their own
+      studies because higher education benefits them personally. To what extent do you agree or disagree?</p>
+      <p style="margin:6px 0 0;">Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+      Write at least 250 words.</p>
+    </div>
+
+    <h3>A. Band 5 Model Essay <span class="pill b5">Band 5.0</span></h3>
+    <div class="essay">
+      <p>Nowadays education is very important topic and many people discuss about who must pay the university.
+      Some people think students pay all money by themselves. I think this is partly true but also government
+      can help, in this essay I will explain.</p>
+      <p>First reason is university give good job and more salary for student. When a person finish university,
+      he can find good work and earn much money. So because student get the benefit, student should pay the cost.
+      This is fair situation for everybody and the society also.</p>
+      <p>But there is other side. Some student is poor and they don't have money for pay expensive fees. If only
+      rich people go to university it is not good and not fair. The government should help these student because
+      country need educated people like doctor and engineer. Also education is good for all country not only one
+      person.</p>
+      <p>In conclusion, I think student can pay some part but government also pay some part. Education is very
+      important for person and for country so we must find solution for this problem and everybody can study.</p>
+    </div>
+    <p class="note">≈ 205 words (under length — itself a Band 5 signal).</p>
+
+    <h3>B. Examiner Comments</h3>
+    <ul>
+      <li><b>Task Response:</b> The essay touches the question but the position is unclear — it says "partly true,"
+      then argues both sides, then sits on the fence. It does not commit to a clear answer to "to what extent."
+      Ideas are relevant but thin, and it is under 250 words. <span class="b5">~5</span></li>
+      <li><b>Coherence &amp; Cohesion:</b> There are paragraphs, but transitions are basic ("First reason," "But there
+      is other side"). One sentence is joined with a comma splice ("...government can help, in this essay..."). The
+      progression is followable but mechanical. <span class="b5">~5</span></li>
+      <li><b>Lexical Resource:</b> Very basic and repetitive — "money," "pay," "student," "good," "important"
+      recur constantly. "Discuss about" is a collocation error. Range is too narrow for 6. <span class="b5">~5</span></li>
+      <li><b>Grammatical Range &amp; Accuracy:</b> Mostly simple sentences. Frequent errors: missing articles ("pay the
+      university," "country need"), subject–verb agreement ("student get"), and singular/plural ("some student is").
+      Errors are noticeable and occasionally slow the reader. <span class="b5">~5</span></li>
+      <li><b>Overall estimated band:</b> <span class="pill b5">Band 5.0</span></li>
+    </ul>
+
+    <h3>C. Error Analysis</h3>
+    <table>
+      <thead><tr><th>Problem in the Band 5 essay</th><th>Why it is a problem</th><th>Improved version</th></tr></thead>
+      <tbody>
+        <tr><td>"many people discuss <b>about</b> who must pay"</td><td>"Discuss" is not followed by "about" — a translation-style collocation error (LR).</td><td>"many people <b>debate who should</b> pay for university"</td></tr>
+        <tr><td>"government can help, in this essay I will explain"</td><td>Comma splice — two sentences joined with only a comma (GRA/CC).</td><td>"the government should also contribute. This essay will explain why."</td></tr>
+        <tr><td>"university give good job"</td><td>Missing article + subject–verb agreement (GRA, Turkish L1: no articles).</td><td>"a university degree leads to a better job"</td></tr>
+        <tr><td>"some student is poor and they don't have money"</td><td>Singular/plural mismatch (GRA).</td><td>"some students are poor and cannot afford the fees"</td></tr>
+        <tr><td>"Education is very important for person and for country"</td><td>Vague, repeated idea; missing articles (TR, LR).</td><td>"Education benefits both the individual and the wider economy"</td></tr>
+      </tbody>
+    </table>
+
+    <h3>D. How to Push This Essay to Band 6</h3>
+    <ul>
+      <li><b>Answer more fully:</b> Choose a clear position in the introduction (e.g. "I partly agree") and stick to it. Make sure every part of "to what extent" is addressed.</li>
+      <li><b>Develop ideas:</b> Use <em>point → explain → example</em>. One idea per paragraph, with a concrete example (a named situation, not "everybody").</li>
+      <li><b>Improve structure:</b> Topic sentence first in each body paragraph; reach 260–280 words.</li>
+      <li><b>Better linking:</b> Replace repeated "and/so/but" with <em>however, as a result, for instance, on the other hand</em>.</li>
+      <li><b>Reduce grammar errors:</b> Target the top two — articles (a/the) and plural agreement. Proofread the last 3 minutes only for these.</li>
+      <li><b>More precise vocabulary:</b> Swap "good job / much money" for "well-paid employment / higher earnings"; "expensive fees" → "tuition fees."</li>
+    </ul>
+    <div class="coach">
+      <b>Coaching script — Mike says:</b>
+      <p class="say">"Look — your ideas here are actually fine. The reason this is a 5 and not a 6 is not your brain,
+      it's your <b>structure</b>. You said 'partly true' but never told the examiner clearly where you stand. Band 6
+      examiners reward a <b>clear position</b> and <b>one idea per paragraph, explained</b>. Same ideas, organised
+      better — that's a 6. Let's prove it."</p>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <h2><span class="num">5</span>Question 2 — Band 6 Demonstration</h2>
+    <p class="note">Question type: <b>Opinion (Agree/Disagree)</b> · Topic: Technology (different topic, similar difficulty)</p>
+    <div class="qbox">
+      <p class="task">Some people think that children today spend too much time using smartphones, and this has a
+      negative effect on their development. To what extent do you agree or disagree?</p>
+      <p style="margin:6px 0 0;">Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+      Write at least 250 words.</p>
+    </div>
+
+    <h3>A. Band 6 Model Essay <span class="pill b6">Band 6.0</span></h3>
+    <div class="essay six">
+      <p>Smartphones have become a normal part of children's lives, and many people worry that young people use
+      them too much. I largely agree that excessive smartphone use can harm children's development, although I
+      believe the devices also bring some benefits when they are used sensibly.</p>
+      <p>On the one hand, there are clear reasons to be concerned. When children spend many hours on their phones,
+      they often have less time for physical activity and face-to-face communication. For example, a child who plays
+      games alone every evening may not develop the social skills that come from playing with friends outdoors. In
+      addition, too much screen time can affect sleep and concentration, which makes learning at school more
+      difficult. These problems suggest that heavy phone use can slow down both physical and social development.</p>
+      <p>On the other hand, smartphones are not only harmful. They give children quick access to educational videos,
+      online dictionaries and learning apps that can support their studies. A student who is preparing for an exam,
+      for instance, can watch a short video that explains a difficult topic more clearly than a textbook. Therefore,
+      the real issue is not the phone itself but how long and in what way it is used.</p>
+      <p>In conclusion, I agree that spending too much time on smartphones can have a negative effect on children,
+      mainly because it reduces exercise and real communication. However, with sensible limits set by parents,
+      these devices can also be a useful learning tool.</p>
+    </div>
+    <p class="note">≈ 265 words.</p>
+
+    <h3>B. Examiner Comments</h3>
+    <ul>
+      <li><b>Task Response:</b> Addresses the task fully with a clear position ("I largely agree...") held throughout.
+      Both the concern and the benefit are developed, and the conclusion restates the view. Development is solid but
+      not deep. <span class="b6">~6</span></li>
+      <li><b>Coherence &amp; Cohesion:</b> Logical paragraphing — one controlling idea per paragraph. Uses a range of
+      cohesive devices ("On the one hand," "For example," "In addition," "Therefore"), occasionally a little
+      mechanical, but the essay is easy to follow. <span class="b6">~6</span></li>
+      <li><b>Lexical Resource:</b> Adequate range for the topic — "face-to-face communication," "screen time,"
+      "concentration," "sensible limits." Some repetition of "phone/smartphone" but meaning is always clear. <span class="b6">~6</span></li>
+      <li><b>Grammatical Range &amp; Accuracy:</b> Mixes simple and complex sentences (relative and conditional clauses).
+      A few minor slips, but most sentences are accurate and communication is never blocked. <span class="b6">~6</span></li>
+      <li><b>Overall estimated band:</b> <span class="pill b6">Band 6.0</span></li>
+    </ul>
+
+    <h3>C. What This Essay Does Better Than the Band 5</h3>
+    <ul>
+      <li><b>Clear, consistent position</b> — the reader knows the writer's view from sentence two and it never wavers.</li>
+      <li><b>One idea per paragraph, properly explained</b> — each body paragraph has a topic sentence, an explanation, and a concrete example.</li>
+      <li><b>Real examples</b> ("a child who plays games alone," "a student preparing for an exam") instead of vague "everybody."</li>
+      <li><b>Varied, correct linking</b> that signals the logic rather than repeating "and/so."</li>
+      <li><b>Complex sentences that stay accurate</b> — relative clauses ("which makes learning... difficult") and conditionals ("when they are used sensibly").</li>
+      <li><b>On length and on task</b> — 265 words, both parts answered, proper conclusion.</li>
+    </ul>
+
+    <h3>D. How to Push This Essay to Band 7</h3>
+    <ul>
+      <li><b>Develop arguments more deeply:</b> Add a second layer — e.g. <em>why</em> reduced face-to-face contact matters long-term (empathy, conflict-resolution), not just that it happens.</li>
+      <li><b>Use more precise examples:</b> Reference a specific, plausible situation or finding rather than a generic "a child who..."</li>
+      <li><b>Cohesion more natural:</b> Reduce signpost linkers ("On the one hand / Therefore") and connect ideas through referencing and word-chains ("this dependence," "such habits").</li>
+      <li><b>Increase grammatical range:</b> Bring in more varied structures — passives, participle clauses ("Used carelessly, smartphones..."), a wider tense range — while keeping accuracy high (aim for mostly error-free sentences).</li>
+      <li><b>Sharper vocabulary:</b> "harm development" → "impede cognitive and social development"; "sensible limits" → "moderate, structured use."</li>
+      <li><b>Stronger conclusion:</b> Don't just restate — add a brief implication or recommendation ("...provided that schools and parents teach balanced habits early").</li>
+    </ul>
+    <div class="amber"><b>Turkish L1 note (teacher):</b> Band 6→7 for Turkish learners usually means winning the
+    <b>article battle</b> consistently and using the <b>passive voice</b> (rare in Turkish) for academic tone.
+    Drill these two before chasing rare vocabulary.</div>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <h2><span class="num">6</span>Side-by-Side: Band 5 vs Band 6</h2>
+    <table>
+      <thead><tr><th>Feature</th><th class="b5">Band 5 Essay</th><th class="b6">Band 6 Essay</th></tr></thead>
+      <tbody>
+        <tr><td>Position</td><td>Unclear / sits on the fence</td><td>Clear and consistent throughout</td></tr>
+        <tr><td>Idea development</td><td>Ideas stated but thin; vague support</td><td>One idea per paragraph, explained + concrete example</td></tr>
+        <tr><td>Paragraphing</td><td>Present but loose; ideas overlap</td><td>Clear, one controlling idea per paragraph</td></tr>
+        <tr><td>Linking</td><td>Repeated "and / so / but"</td><td>Range: however, for instance, as a result, on the other hand</td></tr>
+        <tr><td>Vocabulary</td><td>Basic and repetitive; word-choice errors</td><td>Adequate range; some collocations; minor errors</td></tr>
+        <tr><td>Grammar</td><td>Mostly simple; frequent blocking errors</td><td>Simple + complex; errors rarely block meaning</td></tr>
+        <tr><td>Overall clarity</td><td>Reader must work to follow</td><td>Reader follows easily</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 7 -->
+  <section id="s7">
+    <h2><span class="num">7</span>Classroom Activity — "Spot the Difference"</h2>
+    <h4>Instructions</h4>
+    <p>In pairs, reread both model essays (Sections 4A and 5A). Without looking at the examiner comments, decide
+    <em>which essay is stronger and why</em>. Answer the six questions below together, writing one sentence per
+    answer. You have <b>15 minutes</b>, then we compare as a class.</p>
+
+    <h4>Comparison questions</h4>
+    <ol>
+      <li>In which essay is the writer's opinion clear from the start? Quote the sentence.</li>
+      <li>Find one body paragraph in the Band 6 essay. What is its <em>one</em> main idea?</li>
+      <li>Find a place in the Band 5 essay where the same idea is repeated. Write it down.</li>
+      <li>List three linking words/phrases used in the Band 6 essay that the Band 5 essay does not use.</li>
+      <li>Find one grammar error in the Band 5 essay and correct it.</li>
+      <li>Which essay uses a real example? Write the example.</li>
+    </ol>
+
+    <h4>Pair / group task</h4>
+    <p>Together, write <b>one sentence of advice</b> you would give the Band 5 writer to reach Band 6. Be specific
+    (not "use better English"). Groups read their advice aloud; class votes for the most useful.</p>
+
+    <button class="reveal-btn" onclick="toggle('act-ans')">Show teacher notes &amp; suggested answers</button>
+    <div id="act-ans" class="hidden-answer">
+      <h4>Teacher notes</h4>
+      <p>Keep pairs focused on <b>structure and clarity</b>, not vocabulary. The goal is for students to <em>notice</em>
+      that the Band 6 essay isn't "harder English" — it's clearer organisation and a firm position. Push them to quote
+      exact sentences (evidence, not impressions). Circulate and prompt: "Where exactly does the writer tell us their opinion?"</p>
+      <h4>Suggested answers</h4>
+      <ol>
+        <li>Band 6 — "I largely agree that excessive smartphone use can harm children's development..."</li>
+        <li>Para 2: smartphones reduce physical activity and face-to-face communication. Para 3: smartphones can support learning.</li>
+        <li>"Education is very important for person and for country" / "very important" — repeated idea about importance.</li>
+        <li>e.g. "On the one hand," "For example," "In addition," "Therefore," "On the other hand" (any three).</li>
+        <li>e.g. "university give good job" → "a university degree leads to a good job."</li>
+        <li>Band 6 — "a child who plays games alone every evening..." or "a student who is preparing for an exam."</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section id="s8">
+    <h2><span class="num">8</span>Upgrade Practice — Band 5 → Band 6 Sentences</h2>
+    <p class="note">Five sentences taken from the Band 5 essay. Try rewriting each yourself first, then reveal.</p>
+    <button class="reveal-btn" onclick="toggle('up-ans')">Show problems &amp; Band 6 rewrites</button>
+    <div id="up-ans" class="hidden-answer">
+    <table>
+      <thead><tr><th>Band 5 sentence</th><th>Problem</th><th>Band 6 rewrite</th></tr></thead>
+      <tbody>
+        <tr><td>"Nowadays education is very important topic and many people discuss about who must pay the university."</td>
+            <td>Missing articles; "discuss about"; vague "very important topic" (GRA + LR).</td>
+            <td>"Education is a frequently debated issue, and people often disagree about who should pay for university."</td></tr>
+        <tr><td>"First reason is university give good job and more salary for student."</td>
+            <td>Missing article + subject–verb agreement; basic vocabulary (GRA + LR).</td>
+            <td>"The main reason is that a university degree often leads to better-paid employment."</td></tr>
+        <tr><td>"So because student get the benefit, student should pay the cost."</td>
+            <td>Repetition; plural agreement; weak linking (CC + GRA).</td>
+            <td>"Since graduates gain the personal benefit, it seems fair that they should cover part of the cost."</td></tr>
+        <tr><td>"But there is other side. Some student is poor and they don't have money for pay expensive fees."</td>
+            <td>Missing article; singular/plural; "money for pay" (GRA).</td>
+            <td>"However, there is another side. Some students are poor and cannot afford the high tuition fees."</td></tr>
+        <tr><td>"In conclusion, I think student can pay some part but government also pay some part."</td>
+            <td>No clear position; missing articles; repetition (TR + GRA).</td>
+            <td>"In conclusion, I partly agree: students should fund part of their studies, while the government supports those in financial need."</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section id="s9">
+    <h2><span class="num">9</span>Guided Writing Task — Rebuild One Paragraph</h2>
+    <p>Take the <b>second paragraph</b> of the Band 5 essay and rebuild it to Band 6. Work through the planning
+    questions, use the vocabulary box, then compare with the model.</p>
+
+    <h4>Original weak paragraph</h4>
+    <blockquote>"First reason is university give good job and more salary for student. When a person finish
+    university, he can find good work and earn much money. So because student get the benefit, student should pay
+    the cost. This is fair situation for everybody and the society also."</blockquote>
+
+    <h4>Planning questions</h4>
+    <ol>
+      <li>What is the <b>one</b> main idea of this paragraph? (Write it as a topic sentence.)</li>
+      <li>How can you <b>explain</b> that idea in one more sentence?</li>
+      <li>What <b>concrete example</b> proves it? (Name a job, a situation, a person.)</li>
+      <li>How will you <b>link back</b> to your position in the final sentence?</li>
+    </ol>
+
+    <h4>Useful vocabulary</h4>
+    <p class="note">a university degree · well-paid / higher-earning employment · graduates · gain a personal benefit ·
+    it is reasonable that · for instance · as a result</p>
+
+    <button class="reveal-btn" onclick="toggle('gw-ans')">Show improved model paragraph</button>
+    <div id="gw-ans" class="hidden-answer">
+      <div class="essay six">
+        <p>The strongest argument for students paying is that they gain the greatest personal benefit. A university
+        degree usually leads to higher-earning employment, so graduates earn far more over their careers than people
+        without one. For instance, a qualified engineer or doctor typically earns a salary that quickly outweighs the
+        cost of their studies. As a result, it seems reasonable that those who gain this advantage should contribute
+        to the cost of their education.</p>
+      </div>
+      <p class="note"><b>Why it's now Band 6:</b> one clear idea (personal benefit), a topic sentence, an explanation,
+      a concrete example, and a link back to the position — with correct articles and agreement.</p>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section id="s10">
+    <h2><span class="num">10</span>Homework — One Task 2 Essay</h2>
+    <div class="timer" aria-label="Writing timer">
+      <span class="disp" id="disp">40:00</span>
+      <button onclick="startT()">Start 40-min</button>
+      <button onclick="pauseT()">Pause</button>
+      <button onclick="resetT()">Reset</button>
+      <span class="label">Official Task 2 time. Spend 5 min planning, 30 writing, 5 checking.</span>
+    </div>
+
+    <h4>Student instructions</h4>
+    <p>Write at least <b>250 words</b> in <b>40 minutes</b>. Choose a clear position and keep it. Aim for two body
+    paragraphs, one idea each, with a real example. Then complete the checklist and self-assessment below.</p>
+    <div class="qbox">
+      <p class="task">In many countries, people are choosing to work from home instead of going to an office.
+      Some believe this is a positive development, while others think it has more drawbacks. Do the advantages of
+      working from home outweigh the disadvantages?</p>
+      <p style="margin:6px 0 0;">Give reasons for your answer and include relevant examples. Write at least 250 words.</p>
+    </div>
+    <p class="note">(Note: this is an <em>advantages/disadvantages</em> question — practise transferring today's
+    structure skills to a slightly different essay type. Pair with <b>Collins Writing for IELTS, Unit on Opinion &amp;
+    Argument essays</b>.)</p>
+
+    <h4>Planning template</h4>
+    <table>
+      <tbody>
+        <tr><th>My position (one sentence)</th><td>The advantages outweigh / do not outweigh the disadvantages because…</td></tr>
+        <tr><th>Body 1 — main idea</th><td>Topic sentence: _________ · Explain: _________ · Example: _________</td></tr>
+        <tr><th>Body 2 — main idea</th><td>Topic sentence: _________ · Explain: _________ · Example: _________</td></tr>
+        <tr><th>Conclusion</th><td>Restate position + one final thought: _________</td></tr>
+      </tbody>
+    </table>
+
+    <h4>Band 6 success checklist</h4>
+    <div class="checklist">
+      <label><input type="checkbox"> My opinion is clear in the introduction and does not change.</label>
+      <label><input type="checkbox"> Each body paragraph has ONE main idea and a topic sentence.</label>
+      <label><input type="checkbox"> I used at least one real, specific example.</label>
+      <label><input type="checkbox"> I used a range of linkers (not just and / so / but).</label>
+      <label><input type="checkbox"> I checked articles (a / the) and singular/plural in the last 5 minutes.</label>
+      <label><input type="checkbox"> I wrote at least 250 words and answered every part of the question.</label>
+    </div>
+
+    <h4>Self-assessment questions</h4>
+    <ol>
+      <li>Where exactly did I state my position? Can a reader find it in 5 seconds?</li>
+      <li>Does each body paragraph stick to one idea, or did two ideas blur together?</li>
+      <li>Which two grammar mistakes did I make most? (Write them so we can target them next lesson.)</li>
+    </ol>
+  </section>
+
+  <!-- 11 -->
+  <section id="s11">
+    <h2><span class="num">11</span>Teacher Feedback Guide (Band 5 → Band 6)</h2>
+    <p class="note">Lead with a strength, then give <b>2–3 high-impact fixes only</b> — not a list of everything.
+    Frame errors as patterns to target, not failures.</p>
+
+    <h4>Task Response</h4>
+    <ul>
+      <li>✅ "Your ideas are relevant and on-topic — that's the foundation."</li>
+      <li>➡️ "To reach 6, state your position clearly in the introduction and don't change it. Tell me exactly where you stand."</li>
+    </ul>
+    <h4>Coherence &amp; Cohesion</h4>
+    <ul>
+      <li>✅ "You're using paragraphs — good."</li>
+      <li>➡️ "Give each body paragraph ONE main idea and open it with a topic sentence. Swap repeated 'and/so' for 'however, for instance, as a result.'"</li>
+    </ul>
+    <h4>Vocabulary (Lexical Resource)</h4>
+    <ul>
+      <li>✅ "You communicate your meaning — I always understand you."</li>
+      <li>➡️ "Replace the words you repeat most ('good,' 'money,' 'important') with a more precise alternative. Just 5 upgrades per essay is enough."</li>
+    </ul>
+    <h4>Grammar (GRA)</h4>
+    <ul>
+      <li>✅ "Your simple sentences are mostly accurate."</li>
+      <li>➡️ "Your top two patterns are <b>missing articles</b> and <b>plural agreement</b> — both expected for Turkish speakers. Spend your last 3 minutes hunting only for these."</li>
+    </ul>
+    <h4>Next steps</h4>
+    <ul>
+      <li>"This week: rewrite ONE paragraph from your essay using point → explain → example. That single skill is your fastest route to 6."</li>
+      <li>"Bring me the two grammar mistakes you found in your self-assessment — we'll drill those, not everything at once."</li>
+      <li class="note">Realistic note for Mike: a genuine Band 5 → 6 move typically needs roughly 120 guided hours of
+      well-paced practice. Celebrate the structural wins now; the band number follows the habit.</li>
+    </ul>
+  </section>
+
+  <footer>
+    © LBEnglishCo · Denizli — IELTS Academic Writing Task 2 · Band 5 → 6 lesson.
+    Models are original, examiner-style, and pitched at attainable bands for classroom analysis.
+  </footer>
+</div>
+
+<script>
+  function toggle(id){document.getElementById(id).classList.toggle('show');}
+  /* Homework timer */
+  var total=40*60, left=total, t=null;
+  function fmt(s){var m=Math.floor(s/60),x=s%60;return (m<10?'0':'')+m+':'+(x<10?'0':'')+x;}
+  function draw(){document.getElementById('disp').textContent=fmt(left);}
+  function startT(){if(t)return;t=setInterval(function(){if(left<=0){clearInterval(t);t=null;return;}left--;draw();},1000);}
+  function pauseT(){clearInterval(t);t=null;}
+  function resetT(){pauseT();left=total;draw();}
+  draw();
+</script>
+</body>
+</html>
